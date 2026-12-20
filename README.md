@@ -23,10 +23,6 @@ Bienvenido a mi perfil. Me gusta crear interfaces claras, accesibles y bien cons
 
 <img src="https://skillicons.dev/icons?i=vue,react,tailwind,js,html,css,vite,figma" alt="Frontend"/>
 
-### Backend y bases de datos
-
-<img src="https://skillicons.dev/icons?i=supabase,postgres" alt="Backend"/>
-
 ### Herramientas
 
 <img src="https://skillicons.dev/icons?i=git,github,azure,vscode,linux,vercel" alt="Herramientas"/>
